@@ -42,3 +42,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🐱 | `kotopulta/` | [Catapult Cats](https://wobqqq.github.io/kotopulta/en/) |
 | 🕯️ | `kult/` | [Cult: Global Domination](https://wobqqq.github.io/kult/en/) |
 | 🛵 | `kurer-rush/` | [Courier Rush: Delivery Runner](https://wobqqq.github.io/kurer-rush/en/) |
+| ⚔️ | `pikselnye-valkirii/` | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
