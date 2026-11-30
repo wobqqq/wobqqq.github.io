@@ -44,3 +44,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🛵 | `kurer-rush/` | [Courier Rush: Delivery Runner](https://wobqqq.github.io/kurer-rush/en/) |
 | ⚔️ | `pikselnye-valkirii/` | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
 | 🔷 | `izraztsy/` | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
+| 🐱 | `kotiki-madzhong/` | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |
