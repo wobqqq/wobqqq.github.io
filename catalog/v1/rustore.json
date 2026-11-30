@@ -1,11 +1,21 @@
 {
  "format": 1,
  "store": "rustore",
- "version": 24,
- "issued": "2026-11-27T05:40:40Z",
- "expires": "2027-11-27T05:40:40Z",
+ "version": 25,
+ "issued": "2026-11-30T07:32:44Z",
+ "expires": "2027-11-30T07:32:44Z",
  "mirrors": [],
  "games": [
+  {
+   "slug": "klass-13",
+   "name": "Classroom 13",
+   "nameRu": "Класс №13",
+   "package": "com.classroom13.game",
+   "genre": "arcade",
+   "age": 12,
+   "icon": "klass-13-4ab82e0f.webp",
+   "sha256": "4ab82e0ff87e4b145916e43c58707872b492ae557f5792ad4697bf5c179b3b19"
+  },
   {
    "slug": "stalnoy-front",
    "name": "Steel Front",
