@@ -45,3 +45,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | ⚔️ | `pikselnye-valkirii/` | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
 | 🔷 | `izraztsy/` | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
 | 🐱 | `kotiki-madzhong/` | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |
+| 🦆 | `piksel-utki/` | [Pixel Ducks: Shooter Puzzle](https://wobqqq.github.io/piksel-utki/en/) |
