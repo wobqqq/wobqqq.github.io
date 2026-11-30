@@ -43,3 +43,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🕯️ | `kult/` | [Cult: Global Domination](https://wobqqq.github.io/kult/en/) |
 | 🛵 | `kurer-rush/` | [Courier Rush: Delivery Runner](https://wobqqq.github.io/kurer-rush/en/) |
 | ⚔️ | `pikselnye-valkirii/` | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
+| 🔷 | `izraztsy/` | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
