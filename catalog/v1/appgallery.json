@@ -1,11 +1,22 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 25,
- "issued": "2026-11-30T07:32:44Z",
- "expires": "2027-11-30T07:32:44Z",
+ "version": 26,
+ "issued": "2026-12-01T06:15:41Z",
+ "expires": "2027-12-01T06:15:41Z",
  "mirrors": [],
  "games": [
+  {
+   "slug": "kotopulta",
+   "name": "Catapult Cats",
+   "nameRu": "Котопульта",
+   "package": "com.catapultcats.game",
+   "genre": "puzzle",
+   "age": 6,
+   "icon": "kotopulta-00945727.webp",
+   "sha256": "009457270d04d130ef3af018e0bb7fe9fbcf664962c6652a620884e201a7db78",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120007403"
+  },
   {
    "slug": "okopnyy-front",
    "name": "Trench Front",
