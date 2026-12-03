@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 26,
- "issued": "2026-12-01T06:15:41Z",
- "expires": "2027-12-01T06:15:41Z",
+ "version": 27,
+ "issued": "2026-12-03T06:11:58Z",
+ "expires": "2027-12-03T06:11:58Z",
  "mirrors": [],
  "games": [
   {
@@ -16,6 +16,17 @@
    "icon": "kotopulta-00945727.webp",
    "sha256": "009457270d04d130ef3af018e0bb7fe9fbcf664962c6652a620884e201a7db78",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120007403"
+  },
+  {
+   "slug": "piksel-utki",
+   "name": "Pixel Ducks: Shooter Puzzle",
+   "nameRu": "Пиксель Утки: Головоломка",
+   "package": "com.pixelducks.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "piksel-utki-f7d5a77d.webp",
+   "sha256": "f7d5a77d9caccd2daf7c8f5d40fe3fe1b1ccdc6feb2dbcfb09ccdeb30cdeb490",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120071493"
   },
   {
    "slug": "okopnyy-front",
