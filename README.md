@@ -46,3 +46,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🔷 | `izraztsy/` | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
 | 🐱 | `kotiki-madzhong/` | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |
 | 🦆 | `piksel-utki/` | [Pixel Ducks: Shooter Puzzle](https://wobqqq.github.io/piksel-utki/en/) |
+| 🔩 | `otkruti-bolt/` | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |
