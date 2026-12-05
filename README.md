@@ -49,3 +49,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🔩 | `otkruti-bolt/` | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |
 | 🦎 | `yashcherki-domoy/` | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |
 | 🧶 | `kotiki-na-plede/` | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |
+| 🦉 | `sudoku-sova/` | [Sudoku: Wise Owl](https://wobqqq.github.io/sudoku-sova/en/) |
