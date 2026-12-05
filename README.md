@@ -50,3 +50,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🦎 | `yashcherki-domoy/` | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |
 | 🧶 | `kotiki-na-plede/` | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |
 | 🦉 | `sudoku-sova/` | [Sudoku: Wise Owl](https://wobqqq.github.io/sudoku-sova/en/) |
+| 🌿 | `slova-iz-bukv/` | [Words from Letters: Nature](https://wobqqq.github.io/slova-iz-bukv/en/) |
