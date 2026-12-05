@@ -1,0 +1,30 @@
+/* Words from Letters: Nature: watercolour nature page (paper, pine, lake, leaf) */
+:root { --paper: #FBF6EC; --card: #FFFDF7; --pine: #2E5E4E; --lake: #3A7CA5; --leaf: #7FA650; --bark: #EFE4CE; --ink: #25382F; --soft: #5F6F66; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 17px/1.6 "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--paper);
+  background-image: radial-gradient(ellipse 600px 260px at 10% 0, rgba(127,166,80,.22), transparent 70%),
+                    radial-gradient(ellipse 560px 240px at 95% 8%, rgba(58,124,165,.20), transparent 70%); background-repeat: no-repeat; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 18px 64px; }
+header { display: flex; align-items: center; gap: 18px; margin: 8px 0 22px; }
+header img { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 6px 18px rgba(46,94,78,.30); }
+h1 { font: 700 34px/1.15 Georgia, "Times New Roman", serif; color: var(--pine); margin: 0; }
+h2 { font: 700 23px/1.25 Georgia, "Times New Roman", serif; color: var(--lake); margin: 34px 0 8px; }
+.lead { font-size: 20px; color: var(--pine); font-weight: 500; }
+.tiles { display: flex; gap: 6px; margin: 4px 0 18px; }
+.tiles span { width: 40px; height: 40px; display: grid; place-items: center; background: var(--bark); border: 2px solid #D9C9A6; border-radius: 8px; font: 700 21px Georgia, serif; color: var(--pine); box-shadow: 0 2px 0 #CDBB93; }
+.tiles span:nth-child(odd) { background: #F6EEDB; }
+.card { background: var(--card); border-radius: 22px; padding: 14px 22px; margin: 22px 0; border: 1px solid #E8DEC6; box-shadow: 0 4px 0 #E3D6B6; }
+ul { padding-left: 20px; }
+li { margin: 8px 0; }
+li::marker { color: var(--leaf); }
+a { color: var(--lake); }
+.lang { float: right; font-size: 14px; }
+footer { margin-top: 48px; color: var(--soft); font-size: 14px; border-top: 2px dotted #D9C9A6; padding-top: 14px; }
+.store { display: inline-block; background: var(--pine); color: #FBF6EC; font-weight: 700; text-decoration: none; padding: 13px 26px; border-radius: 999px; box-shadow: 0 3px 0 #1F4337; }
+.store:hover { background: var(--lake); box-shadow: 0 3px 0 #2A5F80; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.stores .store { text-align: center; }
+.shot { text-align: center; margin: 26px 0; }
+.shot img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 20px; box-shadow: 0 8px 24px rgba(46,94,78,.28); border: 3px solid #fff; }
+@media (max-width: 480px) { h1 { font-size: 27px; } .lead { font-size: 18px; } header img { width: 68px; height: 68px; } .tiles span { width: 34px; height: 34px; font-size: 18px; } .stores .store { flex: 1 1 100%; } }
