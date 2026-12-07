@@ -1,11 +1,33 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 27,
- "issued": "2026-12-03T06:11:58Z",
- "expires": "2027-12-03T06:11:58Z",
+ "version": 28,
+ "issued": "2026-12-07T06:36:51Z",
+ "expires": "2027-12-07T06:36:51Z",
  "mirrors": [],
  "games": [
+  {
+   "slug": "kurer-rush",
+   "name": "Courier Rush: Delivery Runner",
+   "nameRu": "Курьер Раш: Доставка на районе",
+   "package": "com.courierrush.game",
+   "genre": "arcade",
+   "age": 6,
+   "icon": "kurer-rush-0bfeab91.webp",
+   "sha256": "0bfeab917cf501db9078819700fe050a19205f86fc19778b5e4d0b48acee3f00",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120050699"
+  },
+  {
+   "slug": "pikselnye-valkirii",
+   "name": "Pixel Valkyries",
+   "nameRu": "Пиксельные валькирии",
+   "package": "com.pixelvalkyries.game",
+   "genre": "strategy",
+   "age": 16,
+   "icon": "pikselnye-valkirii-5ff83ab9.webp",
+   "sha256": "5ff83ab946bfa73e5eaf9baebe38a8fa678ea98257ce9d94fe51c38f70e17f44",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120051401"
+  },
   {
    "slug": "kotopulta",
    "name": "Catapult Cats",
@@ -49,6 +71,17 @@
    "icon": "klass-13-4ab82e0f.webp",
    "sha256": "4ab82e0ff87e4b145916e43c58707872b492ae557f5792ad4697bf5c179b3b19",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C119828585"
+  },
+  {
+   "slug": "kult",
+   "name": "Cult: Global Domination",
+   "nameRu": "Культ: Мировое господство",
+   "package": "com.cultdomination.game",
+   "genre": "strategy",
+   "age": 12,
+   "icon": "kult-535071b1.webp",
+   "sha256": "535071b138cefdbe0f014408605cf93ebe4ff27b70751f65709c28ba29038a91",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120052145"
   },
   {
    "slug": "epokha-znamen",
