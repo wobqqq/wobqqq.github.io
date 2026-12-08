@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 28,
- "issued": "2026-12-07T06:36:51Z",
- "expires": "2027-12-07T06:36:51Z",
+ "version": 29,
+ "issued": "2026-12-08T10:37:03Z",
+ "expires": "2027-12-08T10:37:03Z",
  "mirrors": [],
  "games": [
   {
@@ -390,6 +390,28 @@
    "icon": "aviadispetcher-3c142f53.webp",
    "sha256": "3c142f530b77c01ba3d9d21927acc6a6c32f476baca027497e960fa344e0c853",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C119605867"
+  },
+  {
+   "slug": "kotiki-madzhong",
+   "name": "Kitty Tiles: Triple Match",
+   "nameRu": "Маджонг Котики: Три в ряд",
+   "package": "com.kittytiles.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "kotiki-madzhong-9af3610b.webp",
+   "sha256": "9af3610bc484cd33a51ac2e77b2dcafdaabf729787b7895a8081667b8fca6aab",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120068283"
+  },
+  {
+   "slug": "izraztsy",
+   "name": "Block Puzzle: Blue Tiles",
+   "nameRu": "Изразцы: Блок Головоломка",
+   "package": "com.bluetileblocks.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "izraztsy-adc2048d.webp",
+   "sha256": "adc2048d947c6dad460673ff101efa00bcb5793c0245b526d56e3699c453b618",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120067905"
   }
  ]
 }
