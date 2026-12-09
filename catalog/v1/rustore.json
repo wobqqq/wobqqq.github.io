@@ -1,11 +1,21 @@
 {
  "format": 1,
  "store": "rustore",
- "version": 29,
- "issued": "2026-12-08T10:37:03Z",
- "expires": "2027-12-08T10:37:03Z",
+ "version": 30,
+ "issued": "2026-12-09T11:15:20Z",
+ "expires": "2027-12-09T11:15:20Z",
  "mirrors": [],
  "games": [
+  {
+   "slug": "kurer-rush",
+   "name": "Courier Rush: Delivery Runner",
+   "nameRu": "Курьер Раш: Доставка на районе",
+   "package": "com.courierrush.game",
+   "genre": "arcade",
+   "age": 6,
+   "icon": "kurer-rush-0bfeab91.webp",
+   "sha256": "0bfeab917cf501db9078819700fe050a19205f86fc19778b5e4d0b48acee3f00"
+  },
   {
    "slug": "klass-13",
    "name": "Classroom 13",
