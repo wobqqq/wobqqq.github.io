@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 30,
- "issued": "2026-12-09T11:15:20Z",
- "expires": "2027-12-09T11:15:20Z",
+ "version": 31,
+ "issued": "2026-12-10T11:46:34Z",
+ "expires": "2027-12-10T11:46:34Z",
  "mirrors": [],
  "games": [
   {
@@ -412,6 +412,28 @@
    "icon": "izraztsy-adc2048d.webp",
    "sha256": "adc2048d947c6dad460673ff101efa00bcb5793c0245b526d56e3699c453b618",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120067905"
+  },
+  {
+   "slug": "kotiki-na-plede",
+   "name": "Cats on a Quilt: Logic",
+   "nameRu": "Котики на Пледе: Логика",
+   "package": "com.catsquilt.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "kotiki-na-plede-2499c9da.webp",
+   "sha256": "2499c9da711862595bbd51ee77ce350e5739831c0bff5765c67cf46e1e5aeb01",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120187551"
+  },
+  {
+   "slug": "neonovye-strelki",
+   "name": "Neon Arrows: Escape Maze",
+   "nameRu": "Неоновые Стрелки: Лабиринт",
+   "package": "com.neonarrows.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "neonovye-strelki-9cfb41e8.webp",
+   "sha256": "9cfb41e8c7bac12dabb477e64df87f536ba95b44bc0d5a984e07ba68857a7a8f",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120188367"
   }
  ]
 }
