@@ -55,3 +55,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🎈 | `pasyans-piramida/` | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |
 | 🪨 | `pary-chisel/` | [Number Match: Sea Pebbles](https://wobqqq.github.io/pary-chisel/en/) |
 | ✉️ | `tajnye-pisma/` | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
+| 🦜 | `matem-zagadki/` | [Math Riddles: Pirate Island](https://wobqqq.github.io/matem-zagadki/en/) |
