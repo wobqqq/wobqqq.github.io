@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 31,
- "issued": "2026-12-10T11:46:34Z",
- "expires": "2027-12-10T11:46:34Z",
+ "version": 32,
+ "issued": "2026-12-11T08:27:34Z",
+ "expires": "2027-12-11T08:27:34Z",
  "mirrors": [],
  "games": [
   {
@@ -423,6 +423,28 @@
    "icon": "kotiki-na-plede-2499c9da.webp",
    "sha256": "2499c9da711862595bbd51ee77ce350e5739831c0bff5765c67cf46e1e5aeb01",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120187551"
+  },
+  {
+   "slug": "sudoku-sova",
+   "name": "Sudoku: Wise Owl",
+   "nameRu": "Судоку: Мудрая Сова",
+   "package": "com.sudokuwiseowl.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "sudoku-sova-09b9f42b.webp",
+   "sha256": "09b9f42b293feffb16377cd4d5e7e8f330c7fe7b129fc1c54b9d2282c0e57c73",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120201151"
+  },
+  {
+   "slug": "slova-iz-bukv",
+   "name": "Words from Letters: Nature",
+   "nameRu": "Слова из Букв: Кроссворд",
+   "package": "com.wordsfromletters.game",
+   "genre": "words",
+   "age": 0,
+   "icon": "slova-iz-bukv-c7421a1b.webp",
+   "sha256": "c7421a1b919db9a1332e4cfc0db6922f84f624e25e8f9b065cb0eb12f72a6ad9",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120201339"
   },
   {
    "slug": "neonovye-strelki",
