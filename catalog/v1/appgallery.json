@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 32,
- "issued": "2026-12-11T08:27:34Z",
- "expires": "2027-12-11T08:27:34Z",
+ "version": 33,
+ "issued": "2026-12-11T08:49:40Z",
+ "expires": "2027-12-11T08:49:40Z",
  "mirrors": [],
  "games": [
   {
@@ -412,6 +412,17 @@
    "icon": "izraztsy-adc2048d.webp",
    "sha256": "adc2048d947c6dad460673ff101efa00bcb5793c0245b526d56e3699c453b618",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120067905"
+  },
+  {
+   "slug": "otkruti-bolt",
+   "name": "Screw Puzzle: Clockmaker",
+   "nameRu": "Открути Болт: Часовщик",
+   "package": "com.screwclockmaker.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "otkruti-bolt-7e76cc08.webp",
+   "sha256": "7e76cc084388f9290691932b85b24ed1da27134ada508f43dbae344b55b95f2a",
+   "appGalleryUrl": "https://appgallery.huawei.com/app/C120150531"
   },
   {
    "slug": "kotiki-na-plede",
