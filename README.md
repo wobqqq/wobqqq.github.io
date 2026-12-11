@@ -54,3 +54,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🏮 | `neonovye-strelki/` | [Neon Arrows: Escape Maze](https://wobqqq.github.io/neonovye-strelki/en/) |
 | 🎈 | `pasyans-piramida/` | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |
 | 🪨 | `pary-chisel/` | [Number Match: Sea Pebbles](https://wobqqq.github.io/pary-chisel/en/) |
+| ✉️ | `tajnye-pisma/` | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
