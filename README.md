@@ -53,3 +53,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🌿 | `slova-iz-bukv/` | [Words from Letters: Nature](https://wobqqq.github.io/slova-iz-bukv/en/) |
 | 🏮 | `neonovye-strelki/` | [Neon Arrows: Escape Maze](https://wobqqq.github.io/neonovye-strelki/en/) |
 | 🎈 | `pasyans-piramida/` | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |
+| 🪨 | `pary-chisel/` | [Number Match: Sea Pebbles](https://wobqqq.github.io/pary-chisel/en/) |
