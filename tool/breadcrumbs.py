@@ -86,3 +86,6 @@ missing = [str(p) for slug in GAMES for p in (SITE / slug).glob('**/*.html')
 if missing:
     sys.exit('FAIL breadcrumbs missing on: ' + ', '.join(missing))
 print(f'OK   breadcrumbs on {count} pages of {len(GAMES)} games')
+# The store buttons follow the published catalog ("Coming soon to <store>" where not live yet).
+import subprocess  # noqa: E402
+subprocess.run([sys.executable, '-I', str(pathlib.Path(__file__).with_name('stores.py')), str(SITE)], check=True)
