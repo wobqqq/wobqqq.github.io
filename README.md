@@ -57,3 +57,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | ✉️ | `tajnye-pisma/` | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
 | 🦜 | `matem-zagadki/` | [Math Riddles: Pirate Island](https://wobqqq.github.io/matem-zagadki/en/) |
 | 🦫 | `chislovoj-krossvord/` | [Math Crossword: Beaver Builder](https://wobqqq.github.io/chislovoj-krossvord/en/) |
+| 💠 | `kalejdoskop/` | [Color Flood: Kaleidoscope](https://wobqqq.github.io/kalejdoskop/en/) |
