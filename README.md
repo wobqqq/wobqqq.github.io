@@ -62,3 +62,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🎭 | `teatr-skazok/` | [Nonograms: Fairy Tale Theater](https://wobqqq.github.io/teatr-skazok/en/) |
 | 🪵 | `siluety/` | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |
 | 📒 | `albom-naklejek/` | [Pixel Puzzle: Sticker Album](https://wobqqq.github.io/albom-naklejek/en/) |
+| 🦢 | `tangram-origami/` | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |
