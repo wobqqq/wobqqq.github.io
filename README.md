@@ -60,3 +60,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 💠 | `kalejdoskop/` | [Color Flood: Kaleidoscope](https://wobqqq.github.io/kalejdoskop/en/) |
 | 🪸 | `koralovye-linii/` | [Paint Lines: Coral Reef](https://wobqqq.github.io/koralovye-linii/en/) |
 | 🎭 | `teatr-skazok/` | [Nonograms: Fairy Tale Theater](https://wobqqq.github.io/teatr-skazok/en/) |
+| 🪵 | `siluety/` | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |
