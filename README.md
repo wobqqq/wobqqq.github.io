@@ -65,3 +65,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🦢 | `tangram-origami/` | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |
 | 🐜 | `muravinye-tropy/` | [Connect Dots: Ant Trails](https://wobqqq.github.io/muravinye-tropy/en/) |
 | 💎 | `almaznaya-mozaika/` | [Diamond Painting: Dragon Hoard](https://wobqqq.github.io/almaznaya-mozaika/en/) |
+| 🍮 | `zheleynyy-zator/` | [Jelly Jam: Block Escape](https://wobqqq.github.io/zheleynyy-zator/en/) |
