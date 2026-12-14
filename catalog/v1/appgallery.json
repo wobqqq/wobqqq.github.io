@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 33,
- "issued": "2026-12-11T08:49:40Z",
- "expires": "2027-12-11T08:49:40Z",
+ "version": 34,
+ "issued": "2026-12-14T07:00:41Z",
+ "expires": "2027-12-14T07:00:41Z",
  "mirrors": [],
  "games": [
   {
@@ -434,6 +434,16 @@
    "icon": "kotiki-na-plede-2499c9da.webp",
    "sha256": "2499c9da711862595bbd51ee77ce350e5739831c0bff5765c67cf46e1e5aeb01",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120187551"
+  },
+  {
+   "slug": "yashcherki-domoy",
+   "name": "Lizard Home: Maze Escape",
+   "nameRu": "Ящерки Домой: Лабиринт",
+   "package": "com.lizardhome.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "yashcherki-domoy-ef381f15.webp",
+   "sha256": "ef381f1504210713873c0b70f0de7706ad2f204879e0326f45a1d5cbe13bf9fd"
   },
   {
    "slug": "sudoku-sova",
