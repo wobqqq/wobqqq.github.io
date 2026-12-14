@@ -63,3 +63,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🪵 | `siluety/` | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |
 | 📒 | `albom-naklejek/` | [Pixel Puzzle: Sticker Album](https://wobqqq.github.io/albom-naklejek/en/) |
 | 🦢 | `tangram-origami/` | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |
+| 🐜 | `muravinye-tropy/` | [Connect Dots: Ant Trails](https://wobqqq.github.io/muravinye-tropy/en/) |
