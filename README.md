@@ -67,3 +67,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 💎 | `almaznaya-mozaika/` | [Diamond Painting: Dragon Hoard](https://wobqqq.github.io/almaznaya-mozaika/en/) |
 | 🍮 | `zheleynyy-zator/` | [Jelly Jam: Block Escape](https://wobqqq.github.io/zheleynyy-zator/en/) |
 | 🧀 | `syrnyj-labirint/` | [Mazes: Cheese Castle](https://wobqqq.github.io/syrnyj-labirint/en/) |
+| 🐝 | `pchelinye-soty/` | [Hexa Arrows: Honey Bees](https://wobqqq.github.io/pchelinye-soty/en/) |
