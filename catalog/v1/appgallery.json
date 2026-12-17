@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 36,
- "issued": "2026-12-17T08:10:34Z",
- "expires": "2027-12-17T08:10:34Z",
+ "version": 37,
+ "issued": "2026-12-17T09:58:21Z",
+ "expires": "2027-12-17T09:58:21Z",
  "mirrors": [],
  "games": [
   {
@@ -547,6 +547,16 @@
    "age": 0,
    "icon": "teatr-skazok-b102a4a6.webp",
    "sha256": "b102a4a605c4d679404a0e2b6c04c70b410bba6c7a4d5c713e6b73bc4d98e33b"
+  },
+  {
+   "slug": "koralovye-linii",
+   "name": "Paint Lines: Coral Reef",
+   "nameRu": "Линии Красок: Коралловый Риф",
+   "package": "com.paintlinescoral.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "koralovye-linii-0b03bb16.webp",
+   "sha256": "0b03bb16a4b052a5e70b5b57b595bd49ce96f22f909c8e2044180e196ded4748"
   },
   {
    "slug": "siluety",
