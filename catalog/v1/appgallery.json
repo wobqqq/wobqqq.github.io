@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 34,
- "issued": "2026-12-14T07:00:41Z",
- "expires": "2027-12-14T07:00:41Z",
+ "version": 35,
+ "issued": "2026-12-17T07:32:09Z",
+ "expires": "2027-12-17T07:32:09Z",
  "mirrors": [],
  "games": [
   {
@@ -477,6 +477,76 @@
    "icon": "neonovye-strelki-9cfb41e8.webp",
    "sha256": "9cfb41e8c7bac12dabb477e64df87f536ba95b44bc0d5a984e07ba68857a7a8f",
    "appGalleryUrl": "https://appgallery.huawei.com/app/C120188367"
+  },
+  {
+   "slug": "pary-chisel",
+   "name": "Number Match: Sea Pebbles",
+   "nameRu": "Пары Чисел: Морские Камушки",
+   "package": "com.numbermatchpebbles.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "pary-chisel-278fe508.webp",
+   "sha256": "278fe50802461a29bccd8650eb038ca9cb18fd16e3a86b4111f5eaa828d20c87"
+  },
+  {
+   "slug": "matem-zagadki",
+   "name": "Math Riddles: Pirate Island",
+   "nameRu": "Математические Загадки: Пираты",
+   "package": "com.mathriddlespirates.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "matem-zagadki-2a54b5bf.webp",
+   "sha256": "2a54b5bfe4713319b6232a7334b4af88a0c30d58ede536f130afbcfe5e5adddd"
+  },
+  {
+   "slug": "pasyans-piramida",
+   "name": "Pyramid Solitaire: World Trip",
+   "nameRu": "Пасьянс Пирамида: Вокруг Света",
+   "package": "com.pyramidworldtrip.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "pasyans-piramida-b2cd6996.webp",
+   "sha256": "b2cd699679592f741f26a6cc91d17235967238f8b69462dc3be42c8a0a6af9d1"
+  },
+  {
+   "slug": "chislovoj-krossvord",
+   "name": "Math Crossword: Beaver Builder",
+   "nameRu": "Числовой Кроссворд: Бобёр",
+   "package": "com.mathcrossbeaver.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "chislovoj-krossvord-ce7acebb.webp",
+   "sha256": "ce7acebb77414f3ada9b7db6b8114cfe8562abe6be806119f2d1a999dea6e673"
+  },
+  {
+   "slug": "kalejdoskop",
+   "name": "Color Flood: Kaleidoscope",
+   "nameRu": "Залей Цветом: Калейдоскоп",
+   "package": "com.colorfloodkaleido.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "kalejdoskop-7029d126.webp",
+   "sha256": "7029d126ef9f6dd41c1cefbbe4fb9cddb4c7861801dbd54377598a39c3cbec85"
+  },
+  {
+   "slug": "teatr-skazok",
+   "name": "Nonograms: Fairy Tale Theater",
+   "nameRu": "Японские Кроссворды: Сказки",
+   "package": "com.nonogramtheater.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "teatr-skazok-b102a4a6.webp",
+   "sha256": "b102a4a605c4d679404a0e2b6c04c70b410bba6c7a4d5c713e6b73bc4d98e33b"
+  },
+  {
+   "slug": "siluety",
+   "name": "Silhouette Blocks: Wooden Toys",
+   "nameRu": "Силуэты из Блоков: Игрушки",
+   "package": "com.silhouettetoys.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "siluety-78ef9a4b.webp",
+   "sha256": "78ef9a4bb687d4ba24e7594c08a90b704d225e1c0cf78b8b9dcb49d9c8e67577"
   }
  ]
 }
