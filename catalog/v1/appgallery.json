@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 35,
- "issued": "2026-12-17T07:32:09Z",
- "expires": "2027-12-17T07:32:09Z",
+ "version": 36,
+ "issued": "2026-12-17T08:10:34Z",
+ "expires": "2027-12-17T08:10:34Z",
  "mirrors": [],
  "games": [
   {
@@ -507,6 +507,16 @@
    "age": 0,
    "icon": "pasyans-piramida-b2cd6996.webp",
    "sha256": "b2cd699679592f741f26a6cc91d17235967238f8b69462dc3be42c8a0a6af9d1"
+  },
+  {
+   "slug": "tajnye-pisma",
+   "name": "Cryptogram: Sealed Letters",
+   "nameRu": "Криптограмма: Тайные Письма",
+   "package": "com.cryptogramletters.game",
+   "genre": "words",
+   "age": 0,
+   "icon": "tajnye-pisma-ed6bf0d2.webp",
+   "sha256": "ed6bf0d20f2db2b679d9b750a83727363d23e8277ec02c24024f3f5fd25025eb"
   },
   {
    "slug": "chislovoj-krossvord",
