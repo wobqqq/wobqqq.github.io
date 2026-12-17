@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 38,
- "issued": "2026-12-17T13:14:37Z",
- "expires": "2027-12-17T13:14:37Z",
+ "version": 39,
+ "issued": "2026-12-17T14:03:50Z",
+ "expires": "2027-12-17T14:03:50Z",
  "mirrors": [],
  "games": [
   {
@@ -577,6 +577,16 @@
    "age": 0,
    "icon": "pchelinye-soty-8c334e6f.webp",
    "sha256": "8c334e6fdfbf5094f902833ceae2e5773a8955ab34cd2ddc3fc29aa1cafe9996"
+  },
+  {
+   "slug": "shelkovyj-put",
+   "name": "Color Gradient: Silk Road",
+   "nameRu": "Градиенты Цвета: Шёлковый Путь",
+   "package": "com.huegradientsilk.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "shelkovyj-put-20cb74d2.webp",
+   "sha256": "20cb74d2d66fa604ad78d1e0a1e77b5f65802c24e122f8cc914aa6bc2b8ad0d4"
   }
  ]
 }
