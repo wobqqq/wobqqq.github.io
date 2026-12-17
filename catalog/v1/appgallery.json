@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 37,
- "issued": "2026-12-17T09:58:21Z",
- "expires": "2027-12-17T09:58:21Z",
+ "version": 38,
+ "issued": "2026-12-17T13:14:37Z",
+ "expires": "2027-12-17T13:14:37Z",
  "mirrors": [],
  "games": [
   {
@@ -567,6 +567,16 @@
    "age": 0,
    "icon": "siluety-78ef9a4b.webp",
    "sha256": "78ef9a4bb687d4ba24e7594c08a90b704d225e1c0cf78b8b9dcb49d9c8e67577"
+  },
+  {
+   "slug": "pchelinye-soty",
+   "name": "Hexa Arrows: Honey Bees",
+   "nameRu": "Стрелки Соты: Пчёлы",
+   "package": "com.hexbeesarrows.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "pchelinye-soty-8c334e6f.webp",
+   "sha256": "8c334e6fdfbf5094f902833ceae2e5773a8955ab34cd2ddc3fc29aa1cafe9996"
   }
  ]
 }
