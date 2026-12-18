@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 39,
- "issued": "2026-12-17T14:03:50Z",
- "expires": "2027-12-17T14:03:50Z",
+ "version": 40,
+ "issued": "2026-12-18T05:29:18Z",
+ "expires": "2027-12-18T05:29:18Z",
  "mirrors": [],
  "games": [
   {
@@ -567,6 +567,66 @@
    "age": 0,
    "icon": "siluety-78ef9a4b.webp",
    "sha256": "78ef9a4bb687d4ba24e7594c08a90b704d225e1c0cf78b8b9dcb49d9c8e67577"
+  },
+  {
+   "slug": "albom-naklejek",
+   "name": "Pixel Puzzle: Sticker Album",
+   "nameRu": "Пиксель Пазл: Альбом Наклеек",
+   "package": "com.pixelstickeralbum.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "albom-naklejek-4a3ab409.webp",
+   "sha256": "4a3ab4099dda4e6e12d55391721612e7114b531b6e9fb5bfc98d6ffdccdcf073"
+  },
+  {
+   "slug": "tangram-origami",
+   "name": "Tangram: Origami",
+   "nameRu": "Танграм: Оригами",
+   "package": "com.tangramorigami.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "tangram-origami-9f0be7bc.webp",
+   "sha256": "9f0be7bce7f692892eccf364748b9703bf3f00eb6cf6ea368d9200ea685d3466"
+  },
+  {
+   "slug": "almaznaya-mozaika",
+   "name": "Diamond Painting: Dragon Hoard",
+   "nameRu": "Алмазная Мозаика: Клад Дракона",
+   "package": "com.diamonddragonhoard.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "almaznaya-mozaika-64c0687b.webp",
+   "sha256": "64c0687b30eebeaa3877aa0315a7fcf2e25f7d0e196c330b685ae0eaa41de781"
+  },
+  {
+   "slug": "zheleynyy-zator",
+   "name": "Jelly Jam: Block Escape",
+   "nameRu": "Желейный Затор: Блоки",
+   "package": "com.jellyjamescape.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "zheleynyy-zator-e8ed770a.webp",
+   "sha256": "e8ed770ab40ec42a871165ddd13c4f938014afb3b5193d8e7c3e58d8f8667878"
+  },
+  {
+   "slug": "muravinye-tropy",
+   "name": "Connect Dots: Ant Trails",
+   "nameRu": "Соедини Точки: Муравейник",
+   "package": "com.anttrailsconnect.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "muravinye-tropy-5b11344f.webp",
+   "sha256": "5b11344fa24a7ab6c86357205210515f2c00d940a1922d30e4a6fdaa5b4d4520"
+  },
+  {
+   "slug": "syrnyj-labirint",
+   "name": "Mazes: Cheese Castle",
+   "nameRu": "Лабиринты: Сырный Замок",
+   "package": "com.cheesemazemouse.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "syrnyj-labirint-9d34bf19.webp",
+   "sha256": "9d34bf1905729f282877486b6f87aa845252fc6c11998e7588fd27118c32409d"
   },
   {
    "slug": "pchelinye-soty",
