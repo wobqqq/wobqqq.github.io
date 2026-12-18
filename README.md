@@ -69,3 +69,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🧀 | `syrnyj-labirint/` | [Mazes: Cheese Castle](https://wobqqq.github.io/syrnyj-labirint/en/) |
 | 🐝 | `pchelinye-soty/` | [Hexa Arrows: Honey Bees](https://wobqqq.github.io/pchelinye-soty/en/) |
 | 🧣 | `shelkovyj-put/` | [Color Gradient: Silk Road](https://wobqqq.github.io/shelkovyj-put/en/) |
+| 🐧 | `snezhki-ldinki/` | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |
