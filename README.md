@@ -74,3 +74,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🪖 | `tanki-kreposti/` | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
 | 🎁 | `podarochnyj-kub/` | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |
 | 🏮 | `planeta-fonarej/` | [Word Globe 3D: Lantern Planet](https://wobqqq.github.io/planeta-fonarej/en/) |
+| 🪅 | `pinyaty-3d/` | [Cube Pop 3D: Pinata Party](https://wobqqq.github.io/pinyaty-3d/en/) |
