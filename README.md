@@ -72,3 +72,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🐧 | `snezhki-ldinki/` | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |
 | 🛰️ | `kosmicheskij-musor/` | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |
 | 🪖 | `tanki-kreposti/` | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
+| 🎁 | `podarochnyj-kub/` | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |
