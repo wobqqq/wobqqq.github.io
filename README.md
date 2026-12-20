@@ -78,4 +78,5 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🏝️ | `ostrova-3d/` | [3D Color by Number: Islands](https://wobqqq.github.io/ostrova-3d/en/) |
 | 🦔 | `ezhik-v-listyah/` | [Roll the Ball: Leafy Hedgehog](https://wobqqq.github.io/ezhik-v-listyah/en/) |
 | ⭕ | `krestiki-noliki-3d/` | [Tic Tac Toe 3D: Neon Glow](https://wobqqq.github.io/krestiki-noliki-3d/en/) |
+| 🎨 | `raspisnoj-kub/` | [Block Puzzle 3D: Painted Cube](https://wobqqq.github.io/raspisnoj-kub/en/) |
 | 🦒 | `slova-savanna/` | [Word Savanna 3D: Crossword](https://wobqqq.github.io/slova-savanna/en/) |
