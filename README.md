@@ -81,3 +81,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🎨 | `raspisnoj-kub/` | [Block Puzzle 3D: Painted Cube](https://wobqqq.github.io/raspisnoj-kub/en/) |
 | 🦒 | `slova-savanna/` | [Word Savanna 3D: Crossword](https://wobqqq.github.io/slova-savanna/en/) |
 | 🚃 | `krossvordy-elektrichka/` | [Crossword 3D: Retro Train](https://wobqqq.github.io/krossvordy-elektrichka/en/) |
+| 🌷 | `cvetochnaya-dolina/` | [Fill It 3D: Flower Valley](https://wobqqq.github.io/cvetochnaya-dolina/en/) |
