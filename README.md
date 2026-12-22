@@ -82,3 +82,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🦒 | `slova-savanna/` | [Word Savanna 3D: Crossword](https://wobqqq.github.io/slova-savanna/en/) |
 | 🚃 | `krossvordy-elektrichka/` | [Crossword 3D: Retro Train](https://wobqqq.github.io/krossvordy-elektrichka/en/) |
 | 🌷 | `cvetochnaya-dolina/` | [Fill It 3D: Flower Valley](https://wobqqq.github.io/cvetochnaya-dolina/en/) |
+| 🥁 | `ritm-pryzhok/` | [Rhythm Dash: Drum Cube](https://wobqqq.github.io/ritm-pryzhok/en/) |
