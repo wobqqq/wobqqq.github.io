@@ -1,0 +1,27 @@
+{
+ "name": "Заливка 3D: Цветочная Долина",
+ "short_name": "Заливка 3D: Цветочная Долина",
+ "start_url": "./",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#eaf7ff",
+ "theme_color": "#43a047",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
