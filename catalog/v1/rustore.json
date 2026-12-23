@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "rustore",
- "version": 40,
- "issued": "2026-12-18T05:29:18Z",
- "expires": "2027-12-18T05:29:18Z",
+ "version": 41,
+ "issued": "2026-12-23T06:33:11Z",
+ "expires": "2027-12-23T06:33:11Z",
  "mirrors": [],
  "games": [
   {
@@ -35,6 +35,16 @@
    "age": 12,
    "icon": "stalnoy-front-964b801c.webp",
    "sha256": "964b801c0bcb20ef900a7a79eae23c984e101e91214b6d8a066805fe0d8060f5"
+  },
+  {
+   "slug": "lift-v-panelke",
+   "name": "Panel House Lift",
+   "nameRu": "Лифт в панельке",
+   "package": "com.panelhouselift.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "lift-v-panelke-13dc155b.webp",
+   "sha256": "13dc155b81d511e06aed397915069c91cfb348e8300755e3df166b16c7bf677c"
   },
   {
    "slug": "zatyazhnoy-pryzhok",
