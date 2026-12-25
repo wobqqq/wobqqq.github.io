@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 41,
- "issued": "2026-12-23T06:33:11Z",
- "expires": "2027-12-23T06:33:11Z",
+ "version": 42,
+ "issued": "2026-12-25T11:56:12Z",
+ "expires": "2027-12-25T11:56:12Z",
  "mirrors": [],
  "games": [
   {
@@ -647,6 +647,16 @@
    "age": 0,
    "icon": "shelkovyj-put-20cb74d2.webp",
    "sha256": "20cb74d2d66fa604ad78d1e0a1e77b5f65802c24e122f8cc914aa6bc2b8ad0d4"
+  },
+  {
+   "slug": "ostrova-3d",
+   "name": "3D Color by Number: Islands",
+   "nameRu": "3D Раскраска по Номерам",
+   "package": "com.voxelislands3d.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "ostrova-3d-29345bb0.webp",
+   "sha256": "29345bb0a5e95e244e9e6227e3baa60c60e3493f162105652d6edd2a19512127"
   }
  ]
 }
