@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 42,
- "issued": "2026-12-25T11:56:12Z",
- "expires": "2027-12-25T11:56:12Z",
+ "version": 43,
+ "issued": "2026-12-25T14:32:10Z",
+ "expires": "2027-12-25T14:32:10Z",
  "mirrors": [],
  "games": [
   {
@@ -647,6 +647,16 @@
    "age": 0,
    "icon": "shelkovyj-put-20cb74d2.webp",
    "sha256": "20cb74d2d66fa604ad78d1e0a1e77b5f65802c24e122f8cc914aa6bc2b8ad0d4"
+  },
+  {
+   "slug": "snezhki-ldinki",
+   "name": "Balls vs Bricks: Ice Penguins",
+   "nameRu": "Шарики и Кирпичи: Пингвины",
+   "package": "com.iceballspenguins.game",
+   "genre": "arcade",
+   "age": 0,
+   "icon": "snezhki-ldinki-724c894d.webp",
+   "sha256": "724c894dae256142f5e53d62f69cb55cc22ec22cf27619e31f722f1a578ef43d"
   },
   {
    "slug": "ostrova-3d",
