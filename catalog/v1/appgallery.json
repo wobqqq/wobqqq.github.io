@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 43,
- "issued": "2026-12-25T14:32:10Z",
- "expires": "2027-12-25T14:32:10Z",
+ "version": 44,
+ "issued": "2026-12-27T07:26:35Z",
+ "expires": "2027-12-27T07:26:35Z",
  "mirrors": [],
  "games": [
   {
@@ -667,6 +667,16 @@
    "age": 0,
    "icon": "ostrova-3d-29345bb0.webp",
    "sha256": "29345bb0a5e95e244e9e6227e3baa60c60e3493f162105652d6edd2a19512127"
+  },
+  {
+   "slug": "podarochnyj-kub",
+   "name": "Cube Arrows: Gift Unwrap",
+   "nameRu": "Стрелки на Кубе: Подарки",
+   "package": "com.unwrapcubegifts.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "podarochnyj-kub-1593e18a.webp",
+   "sha256": "1593e18a0d0921e469e0043a407a737d3093d6ddd4613e85da8529a45980d483"
   }
  ]
 }
