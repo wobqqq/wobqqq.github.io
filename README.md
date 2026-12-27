@@ -84,3 +84,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🌷 | `cvetochnaya-dolina/` | [Fill It 3D: Flower Valley](https://wobqqq.github.io/cvetochnaya-dolina/en/) |
 | 🥁 | `ritm-pryzhok/` | [Rhythm Dash: Drum Cube](https://wobqqq.github.io/ritm-pryzhok/en/) |
 | 🎖️ | `tanki-tri-v-ryad/` | [Tank Match 3: WW2 Battles](https://wobqqq.github.io/tanki-tri-v-ryad/en/) |
+| 🐘 | `robozveri-3d/` | [Screw Puzzle 3D: Robo Zoo](https://wobqqq.github.io/robozveri-3d/en/) |
