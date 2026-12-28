@@ -87,3 +87,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🐘 | `robozveri-3d/` | [Screw Puzzle 3D: Robo Zoo](https://wobqqq.github.io/robozveri-3d/en/) |
 | 🕵️ | `skanvordy-detektiv/` | [Crossword Cube 3D: Detective](https://wobqqq.github.io/skanvordy-detektiv/en/) |
 | 🌸 | `anime-pazly-3d/` | [Anime Jigsaw 3D: Sakura Cube](https://wobqqq.github.io/anime-pazly-3d/en/) |
+| 🎂 | `slova-torty/` | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |
