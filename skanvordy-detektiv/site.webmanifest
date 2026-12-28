@@ -1,0 +1,27 @@
+{
+ "name": "Сканворды 3D: Детектив",
+ "short_name": "Сканворды 3D: Детектив",
+ "start_url": "./",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#ece2f5",
+ "theme_color": "#3b2a5c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
