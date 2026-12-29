@@ -88,3 +88,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🕵️ | `skanvordy-detektiv/` | [Crossword Cube 3D: Detective](https://wobqqq.github.io/skanvordy-detektiv/en/) |
 | 🌸 | `anime-pazly-3d/` | [Anime Jigsaw 3D: Sakura Cube](https://wobqqq.github.io/anime-pazly-3d/en/) |
 | 🎂 | `slova-torty/` | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |
+| 🖍️ | `anime-raskraska-3d/` | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |
