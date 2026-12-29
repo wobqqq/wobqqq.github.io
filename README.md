@@ -90,3 +90,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🎂 | `slova-torty/` | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |
 | 🖍️ | `anime-raskraska-3d/` | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |
 | 🏃‍♀️ | `pobeg-iz-tyurmy/` | [Prison Escape: Parkour Run](https://wobqqq.github.io/pobeg-iz-tyurmy/en/) |
+| 🪓 | `kolka-drov/` | [Wood Chop: Taiga Master](https://wobqqq.github.io/kolka-drov/en/) |
