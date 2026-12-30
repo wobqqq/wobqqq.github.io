@@ -91,3 +91,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🖍️ | `anime-raskraska-3d/` | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |
 | 🏃‍♀️ | `pobeg-iz-tyurmy/` | [Prison Escape: Parkour Run](https://wobqqq.github.io/pobeg-iz-tyurmy/en/) |
 | 🪓 | `kolka-drov/` | [Wood Chop: Taiga Master](https://wobqqq.github.io/kolka-drov/en/) |
+| 🏡 | `mini-doma/` | [Tiny Homes: Tile Match Design](https://wobqqq.github.io/mini-doma/en/) |
