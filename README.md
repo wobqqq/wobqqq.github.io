@@ -92,3 +92,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🏃‍♀️ | `pobeg-iz-tyurmy/` | [Prison Escape: Parkour Run](https://wobqqq.github.io/pobeg-iz-tyurmy/en/) |
 | 🪓 | `kolka-drov/` | [Wood Chop: Taiga Master](https://wobqqq.github.io/kolka-drov/en/) |
 | 🏡 | `mini-doma/` | [Tiny Homes: Tile Match Design](https://wobqqq.github.io/mini-doma/en/) |
+| 🧽 | `uborka-i-dekor/` | [Clean and Decor: Match 3 Home](https://wobqqq.github.io/uborka-i-dekor/en/) |
