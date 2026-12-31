@@ -96,3 +96,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🧽 | `uborka-i-dekor/` | [Clean and Decor: Match 3 Home](https://wobqqq.github.io/uborka-i-dekor/en/) |
 | 💆‍♀️ | `salon-krasoty-spa/` | [Beauty Salon: Spa Makeover](https://wobqqq.github.io/salon-krasoty-spa/en/) |
 | 🦄 | `edinorozhek-zefirka/` | [Baby Unicorn Marshy: Pet Care](https://wobqqq.github.io/edinorozhek-zefirka/en/) |
+| 🧁 | `istoriya-very/` | [Vera’s Story: Blast Makeover](https://wobqqq.github.io/istoriya-very/en/) |
