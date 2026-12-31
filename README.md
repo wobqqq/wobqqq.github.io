@@ -94,3 +94,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🏡 | `mini-doma/` | [Tiny Homes: Tile Match Design](https://wobqqq.github.io/mini-doma/en/) |
 | 💇‍♀️ | `studiya-stilya/` | [Makeover Studio: Style Puzzle](https://wobqqq.github.io/studiya-stilya/en/) |
 | 🧽 | `uborka-i-dekor/` | [Clean and Decor: Match 3 Home](https://wobqqq.github.io/uborka-i-dekor/en/) |
+| 💆‍♀️ | `salon-krasoty-spa/` | [Beauty Salon: Spa Makeover](https://wobqqq.github.io/salon-krasoty-spa/en/) |
