@@ -97,3 +97,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 💆‍♀️ | `salon-krasoty-spa/` | [Beauty Salon: Spa Makeover](https://wobqqq.github.io/salon-krasoty-spa/en/) |
 | 🦄 | `edinorozhek-zefirka/` | [Baby Unicorn Marshy: Pet Care](https://wobqqq.github.io/edinorozhek-zefirka/en/) |
 | 🧁 | `istoriya-very/` | [Vera’s Story: Blast Makeover](https://wobqqq.github.io/istoriya-very/en/) |
+| 🐱 | `moj-kotenok/` | [My Kitten: Real Cat Life](https://wobqqq.github.io/moj-kotenok/en/) |
