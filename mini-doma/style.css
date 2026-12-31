@@ -1,4 +1,4 @@
-:root { --bg: #efe6d8; --card: #fbf6ea; --ink: #3a2a1c; --soft: #7a6450; --accent: #1f5560; --sunny: #ffd48a; }
+:root { --bg: #ffe3ef; --card: #fff7fb; --ink: #5b1e46; --soft: #93587c; --accent: #c2246c; --sunny: #ffe08a; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 "Rubik", system-ui, sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
@@ -7,7 +7,7 @@ header img { width: 72px; height: 72px; border-radius: 18px; }
 h1 { font-size: 34px; line-height: 1.15; margin: 0; }
 h2 { color: var(--accent); font-size: 22px; margin: 32px 0 8px; }
 .lead { font-size: 20px; }
-.card { background: var(--card); border-radius: 20px; padding: 16px 20px; margin: 20px 0; box-shadow: 0 4px 0 #d9b27c; }
+.card { background: var(--card); border-radius: 20px; padding: 16px 20px; margin: 20px 0; box-shadow: 0 4px 0 #ffb8d5; }
 ul { padding-left: 20px; }
 li { margin: 6px 0; }
 a { color: var(--accent); }
