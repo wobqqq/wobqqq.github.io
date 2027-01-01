@@ -100,3 +100,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🐱 | `moj-kotenok/` | [My Kitten: Real Cat Life](https://wobqqq.github.io/moj-kotenok/en/) |
 | 🐈 | `govoryashchaya-koshka/` | [Talking Cat Bianca: City Style](https://wobqqq.github.io/govoryashchaya-koshka/en/) |
 | 👠 | `modnyj-poedinok/` | [Fashion Duel: Dress Up Queen](https://wobqqq.github.io/modnyj-poedinok/en/) |
+| 🎬 | `zvezda-ekrana/` | [Movie Star Story: Rise to Fame](https://wobqqq.github.io/zvezda-ekrana/en/) |
