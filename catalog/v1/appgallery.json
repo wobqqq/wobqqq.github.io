@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 47,
- "issued": "2027-01-01T08:58:09Z",
- "expires": "2028-01-01T08:58:09Z",
+ "version": 48,
+ "issued": "2027-01-01T09:35:53Z",
+ "expires": "2028-01-01T09:35:53Z",
  "mirrors": [],
  "games": [
   {
@@ -727,6 +727,16 @@
    "age": 0,
    "icon": "ezhik-v-listyah-f375ce1a.webp",
    "sha256": "f375ce1a80ffc156e24135be568bd0915efafb00f59e9fb4e69485e8511f52f4"
+  },
+  {
+   "slug": "krestiki-noliki-3d",
+   "name": "Tic Tac Toe 3D: Neon Glow",
+   "nameRu": "Крестики Нолики 3D: Неон",
+   "package": "com.tictactoe3d.neonglow",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "krestiki-noliki-3d-49aaf464.webp",
+   "sha256": "49aaf4649d8b8605df8431de54325a4623e967aaf32395ee3974165dd67341ce"
   },
   {
    "slug": "krossvordy-elektrichka",
