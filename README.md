@@ -99,3 +99,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🧁 | `istoriya-very/` | [Vera’s Story: Blast Makeover](https://wobqqq.github.io/istoriya-very/en/) |
 | 🐱 | `moj-kotenok/` | [My Kitten: Real Cat Life](https://wobqqq.github.io/moj-kotenok/en/) |
 | 🐈 | `govoryashchaya-koshka/` | [Talking Cat Bianca: City Style](https://wobqqq.github.io/govoryashchaya-koshka/en/) |
+| 👠 | `modnyj-poedinok/` | [Fashion Duel: Dress Up Queen](https://wobqqq.github.io/modnyj-poedinok/en/) |
