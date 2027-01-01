@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 46,
- "issued": "2027-01-01T08:20:28Z",
- "expires": "2028-01-01T08:20:28Z",
+ "version": 47,
+ "issued": "2027-01-01T08:58:09Z",
+ "expires": "2028-01-01T08:58:09Z",
  "mirrors": [],
  "games": [
   {
@@ -687,6 +687,16 @@
    "age": 0,
    "icon": "podarochnyj-kub-1593e18a.webp",
    "sha256": "1593e18a0d0921e469e0043a407a737d3093d6ddd4613e85da8529a45980d483"
+  },
+  {
+   "slug": "planeta-fonarej",
+   "name": "Word Globe 3D: Lantern Planet",
+   "nameRu": "Слова 3D: Планета Фонарей",
+   "package": "com.wordglobe3d.lanternplanet",
+   "genre": "words",
+   "age": 0,
+   "icon": "planeta-fonarej-c3b2b5ba.webp",
+   "sha256": "c3b2b5ba8614c97130fddef4d2cf9969e5ffa444c7203f5d5ae95e5d46aa7f1a"
   },
   {
    "slug": "pinyaty-3d",
