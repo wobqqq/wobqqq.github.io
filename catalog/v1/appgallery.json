@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 45,
- "issued": "2027-01-01T07:09:51Z",
- "expires": "2028-01-01T07:09:51Z",
+ "version": 46,
+ "issued": "2027-01-01T08:20:28Z",
+ "expires": "2028-01-01T08:20:28Z",
  "mirrors": [],
  "games": [
   {
@@ -689,6 +689,16 @@
    "sha256": "1593e18a0d0921e469e0043a407a737d3093d6ddd4613e85da8529a45980d483"
   },
   {
+   "slug": "pinyaty-3d",
+   "name": "Cube Pop 3D: Pinata Party",
+   "nameRu": "Взрыв Кубиков 3D: Пиньяты",
+   "package": "com.cubepop3d.pinataparty",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "pinyaty-3d-8fab145e.webp",
+   "sha256": "8fab145ed1c7e6f11916312e2e7cc61095a2df0f49492b869608b1dc9a202f99"
+  },
+  {
    "slug": "slova-savanna",
    "name": "Word Savanna 3D: Crossword",
    "nameRu": "Слова из Букв 3D: Саванна",
@@ -707,6 +717,16 @@
    "age": 0,
    "icon": "ezhik-v-listyah-f375ce1a.webp",
    "sha256": "f375ce1a80ffc156e24135be568bd0915efafb00f59e9fb4e69485e8511f52f4"
+  },
+  {
+   "slug": "krossvordy-elektrichka",
+   "name": "Crossword 3D: Retro Train",
+   "nameRu": "Кроссворды 3D: Электричка",
+   "package": "com.crossword3d.elektrichka",
+   "genre": "words",
+   "age": 12,
+   "icon": "krossvordy-elektrichka-df6be471.webp",
+   "sha256": "df6be47166f56065329ec2eb636cd025c30e47d31dd7d0b76417f00694a45cab"
   },
   {
    "slug": "raspisnoj-kub",
