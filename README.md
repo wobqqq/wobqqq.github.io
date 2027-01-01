@@ -101,3 +101,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 🐈 | `govoryashchaya-koshka/` | [Talking Cat Bianca: City Style](https://wobqqq.github.io/govoryashchaya-koshka/en/) |
 | 👠 | `modnyj-poedinok/` | [Fashion Duel: Dress Up Queen](https://wobqqq.github.io/modnyj-poedinok/en/) |
 | 🎬 | `zvezda-ekrana/` | [Movie Star Story: Rise to Fame](https://wobqqq.github.io/zvezda-ekrana/en/) |
+| 🍔 | `vkusnyj-kruiz/` | [Tasty Cruise: Restaurant Game](https://wobqqq.github.io/vkusnyj-kruiz/en/) |
