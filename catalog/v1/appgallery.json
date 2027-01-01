@@ -1,9 +1,9 @@
 {
  "format": 1,
  "store": "appgallery",
- "version": 44,
- "issued": "2026-12-27T07:26:35Z",
- "expires": "2027-12-27T07:26:35Z",
+ "version": 45,
+ "issued": "2027-01-01T07:09:51Z",
+ "expires": "2028-01-01T07:09:51Z",
  "mirrors": [],
  "games": [
   {
@@ -649,6 +649,16 @@
    "sha256": "20cb74d2d66fa604ad78d1e0a1e77b5f65802c24e122f8cc914aa6bc2b8ad0d4"
   },
   {
+   "slug": "kosmicheskij-musor",
+   "name": "Take Apart 3D: Space Junk",
+   "nameRu": "Разбери 3D: Космическая Свалка",
+   "package": "com.spacejunk3d.game",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "kosmicheskij-musor-ed7781fe.webp",
+   "sha256": "ed7781fe3964e026837ec8f65d18a6c9cff7ec90ce010c973827a64e353e1953"
+  },
+  {
    "slug": "snezhki-ldinki",
    "name": "Balls vs Bricks: Ice Penguins",
    "nameRu": "Шарики и Кирпичи: Пингвины",
@@ -677,6 +687,36 @@
    "age": 0,
    "icon": "podarochnyj-kub-1593e18a.webp",
    "sha256": "1593e18a0d0921e469e0043a407a737d3093d6ddd4613e85da8529a45980d483"
+  },
+  {
+   "slug": "slova-savanna",
+   "name": "Word Savanna 3D: Crossword",
+   "nameRu": "Слова из Букв 3D: Саванна",
+   "package": "com.wordsavanna3d.game",
+   "genre": "words",
+   "age": 0,
+   "icon": "slova-savanna-bb38d488.webp",
+   "sha256": "bb38d488aab6b7688cbab16662fc321e692904723dd25f2ead3fee04e067c7ab"
+  },
+  {
+   "slug": "ezhik-v-listyah",
+   "name": "Roll the Ball: Leafy Hedgehog",
+   "nameRu": "Катись Шарик: Ёжик в Листьях",
+   "package": "com.rollhedgehog.leafmaze",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "ezhik-v-listyah-f375ce1a.webp",
+   "sha256": "f375ce1a80ffc156e24135be568bd0915efafb00f59e9fb4e69485e8511f52f4"
+  },
+  {
+   "slug": "raspisnoj-kub",
+   "name": "Block Puzzle 3D: Painted Cube",
+   "nameRu": "Блоки 3D: Расписной Куб",
+   "package": "com.blockpuzzle3d.paintedcube",
+   "genre": "puzzle",
+   "age": 0,
+   "icon": "raspisnoj-kub-e4fe0636.webp",
+   "sha256": "e4fe063629b10ecbc2799f6524da33b78de0bda81bc7df8461608dcacc576b03"
   }
  ]
 }
