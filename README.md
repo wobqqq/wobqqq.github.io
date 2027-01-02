@@ -102,3 +102,4 @@ Each game folder is a copy of the `website/` folder of the game's own (private) 
 | 👠 | `modnyj-poedinok/` | [Fashion Duel: Dress Up Queen](https://wobqqq.github.io/modnyj-poedinok/en/) |
 | 🎬 | `zvezda-ekrana/` | [Movie Star Story: Rise to Fame](https://wobqqq.github.io/zvezda-ekrana/en/) |
 | 🍔 | `vkusnyj-kruiz/` | [Tasty Cruise: Restaurant Game](https://wobqqq.github.io/vkusnyj-kruiz/en/) |
+| 🦸 | `devochki-geroi/` | [Hero Girls: Save the City](https://wobqqq.github.io/devochki-geroi/en/) |
